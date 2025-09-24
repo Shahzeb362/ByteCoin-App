@@ -8,8 +8,7 @@ It provides real-time conversion so users can track Bitcoin’s value instantly.
 ## 📱 Screenshots
 
 ### Main Screen
-![Main Screen](Document/screenshot1.png)
-
+<img src="Document/screenshot1.png" alt="Main Screen" width="250" />
 ---
 
 ## 🚀 Features
